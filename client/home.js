@@ -10,11 +10,13 @@ async function api(path,data){
  return body
 }
 function refresh(){
- $('#account').textContent=player?'登出':'登入／註冊'
+ $('#account').textContent=local?'訪客模式':player?'登出':'登入／註冊'
+ $('#account').disabled=local
+ $('#history').disabled=local
  $('#identity').textContent=player?player.name+'　·　完成 '+player.runs.length+' 次登山':'線上訪客試玩 · 照片與三角點牌保存在此瀏覽器'
  for(const b of document.querySelectorAll('[data-hero]'))b.setAttribute('aria-pressed',b.dataset.hero===hero)
 }
-function busy(value){for(const b of document.querySelectorAll('.lodge button:not(.stageGrid button)'))b.disabled=value}
+function busy(value){for(const b of document.querySelectorAll('.lodge button:not(.stageGrid button)'))b.disabled=value;if(local){$('#account').disabled=true;$('#history').disabled=true}}
 async function run(fn){
  busy(true);$('#status').textContent=''
  try{await fn()}catch(e){$('#status').textContent=e.message}finally{busy(false)}
