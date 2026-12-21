@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+ <defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#ff9461"/><stop offset="1" stop-color="#ffe995"/></linearGradient>
+  <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#43e4ef"/><stop offset="1" stop-color="#0069ab"/></linearGradient>
+  <clipPath id="rim"><circle cx="48" cy="48" r="44"/></clipPath>
+ </defs>
+ <g clip-path="url(#rim)">
+  <path fill="url(#sky)" d="M0 0H96V52H0Z"/>
+  <circle cx="50" cy="38" r="19" fill="#fffbc1" stroke="#ffcc54" stroke-width="3"/>
+  <path fill="#247a80" d="M0 31 17 33 35 48H0ZM96 21 77 34 73 40 61 48H96Z"/>
+  <path fill="url(#sea)" d="M0 46H96V96H0Z"/>
+  <path stroke="#fff7bc" stroke-width="4" stroke-linecap="round" d="M34 48H65M42 55H57M38 62H52M47 69H55"/>
+  <path fill="#10bfcf" stroke="#e8ffff" stroke-width="4" d="M0 72Q12 63 25 72T51 72T78 72T104 72V99H0Z"/>
+  <path fill="#087ab2" stroke="#88f6ff" stroke-width="4" d="M0 86Q16 78 31 85T59 85T90 85V99H0Z"/>
+  <path d="M20 26Q27 24 31 30Q33 23 41 22" stroke="#1a5657" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+ </g>
+ <circle cx="48" cy="48" r="44" fill="none" stroke="#ffdc83" stroke-width="4"/>
+</svg>

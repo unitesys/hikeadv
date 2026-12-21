@@ -65,7 +65,11 @@ $('#guide').onclick=()=>{
  if(book)book.focus()
  else location.href='handbook.html'
 }
-$('#firstTrail').onclick=()=>$('#go').focus()
-$('#go').onclick=()=>location.href='trail.html?teapot'
+let stage='teapot'
+for(const btn of document.querySelectorAll('[data-stage]'))btn.onclick=()=>{
+ stage=btn.dataset.stage
+ for(const b of document.querySelectorAll('[data-stage]'))b.setAttribute('aria-pressed',String(btn===b))
+}
+$('#go').onclick=()=>location.href='trail.html?'+stage
 run(async()=>{if(!local)player=await api('me');hero=player?.hero||hero;refresh()})
 window.onpageshow=e=>{if(e.persisted)location.reload()}
