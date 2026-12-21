@@ -152,7 +152,11 @@
 .teapot #practice,.teapot [hidden]{display:none!important}
 .teapot #task{grid-column:1/-1;text-align:center;color:#ffe39c;font-size:1.06cqw}
 .teapot #enemy{top:19%}
-.teapot #register{position:absolute;left:50%;bottom:21%;transform:translateX(-50%);background:#ffda71;color:#233e30;font-weight:800}
+.game.teapot :is(#register,#summitScope){position:absolute;transform:translate(-50%,-50%);width:8cqw;min-width:40px;height:8cqw;min-height:40px;padding:0;border:0;background:transparent;box-shadow:none;cursor:pointer;touch-action:manipulation}
+.game.teapot #register img{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 0 .35cqw #fff6a5) drop-shadow(0 .2cqw .14cqw #57361099)}
+.game.teapot #summitScope{height:19cqw}
+.game.teapot :is(#register,#summitScope):focus-visible{outline:3px solid #ffe59c}
+.game.teapot #register:hover img{transform:scale(1.06)}
 .teapot #forecast{background:#fff3c4;color:#163e38}
 #brief,#teaEnd{margin:auto;border:0;border-radius:1.4em;box-shadow:0 20px 70px #00191355;background:#fffaf0;color:#143f38;padding:1.45em 1.65em;font:600 clamp(13px,min(1.35vw,2.35vh),20px)/1.5 'Microsoft JhengHei',sans-serif;width:min(61em,95vw);max-height:95dvh;overflow:auto;touch-action:pan-y}
 #brief::backdrop,#teaEnd::backdrop{background:#062f33bb;backdrop-filter:blur(7px)}
@@ -199,7 +203,9 @@
 #teaEnd h2{display:block}
 #panel #report .teaWeather small{margin:0}
 .teapot #forecast{color:#184538}
-.summitPhotoLink{display:inline-block;margin:.65em 0;padding:.58em .88em;border-radius:.7em;background:linear-gradient(#fff0bc,#ffd366);box-shadow:inset 0 .1em #fff8d7,0 .14em #a66b23;color:#174638!important;font-weight:900;text-decoration:none}
+.game :is(#badgeCard,#teaEnd) a.summitPhotoLink{display:inline-block;margin:.65em 0;padding:.55em .85em;border-radius:.7em;background:#105849;color:#fff!important;font-weight:800;font-size:clamp(16px,1.65cqw,24px);line-height:1.45;text-align:center;white-space:nowrap;text-decoration:none}
+.game :is(#badgeCard,#teaEnd) a.summitPhotoLink:hover{background:#083c33}
+.game a.summitPhotoLink[hidden],.game.teapot :is(#register,#summitScope)[hidden]{display:none!important}
 #teaEnd .summitPhotoLink{display:block}
 
 #brief .teaHead nav{display:flex;position:static;gap:.5em}
