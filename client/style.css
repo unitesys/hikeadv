@@ -328,8 +328,10 @@
 .stageGrid{grid-template-columns:1.3fr 1fr 1fr}
 .stageGrid button{padding:1.1em 0;background:#e5e5de;color:#737c79;cursor:default}
 .stageGrid small{display:block;font-size:.76em;border:0;padding:0;margin-top:.4em;color:inherit}
-#firstTrail{position:relative;isolation:isolate}
-#firstTrail .trailPlaque{position:absolute;top:.38em;right:.48em;z-index:1;padding:.22em .48em;border:.08em solid #f2c777;border-radius:.32em;background:linear-gradient(160deg,#bb7541,#814522 62%,#62371f);box-shadow:inset 0 .08em #ffe4a466,0 .14em #4f2b19;color:#fff0c8;font-size:.58em;letter-spacing:.1em;line-height:1.15;text-shadow:0 .06em #57301c;transform:rotate(3deg)}
+#firstTrail{display:grid;grid-template-columns:minmax(0,1fr) 4.2em;align-items:center;gap:.25em;padding:.55em .35em;text-align:center}
+#firstTrail .stageCopy{display:block}
+#firstTrail .stageCopy small{display:block;margin-top:.35em;font-size:.76em;color:inherit}
+#firstTrail .trailBadge{display:block;width:4.1em;aspect-ratio:1;object-fit:contain;justify-self:center;background:none;border:0;border-radius:0;padding:0;filter:drop-shadow(0 .13em .17em #062c29aa)}
 #go,#submitAuth{background:linear-gradient(#ffdc79,#ffad35);box-shadow:inset 0 .12em #ffebac,0 .22em #ae581d;color:#53320c;font-size:1.22em;width:100%}
 .summitHome dialog,.soundBox{width:min(92vw,510px);max-height:90dvh;overflow:auto;line-height:1.65;font-size:16px;touch-action:pan-y}
 .summitHome dialog::backdrop,.soundBox::backdrop{background:#102c30aa;backdrop-filter:blur(4px)}
