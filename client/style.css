@@ -199,6 +199,8 @@
 #teaEnd h2{display:block}
 #panel #report .teaWeather small{margin:0}
 .teapot #forecast{color:#184538}
+.summitPhotoLink{display:inline-block;margin:.65em 0;padding:.58em .88em;border-radius:.7em;background:linear-gradient(#fff0bc,#ffd366);box-shadow:inset 0 .1em #fff8d7,0 .14em #a66b23;color:#174638!important;font-weight:900;text-decoration:none}
+#teaEnd .summitPhotoLink{display:block}
 
 #brief .teaHead nav{display:flex;position:static;gap:.5em}
 #brief .teaHead nav a{margin:0;font-size:.88em;padding:.6em .85em}
@@ -329,9 +331,9 @@
 .stageGrid button{padding:1.1em 0;background:#e5e5de;color:#737c79;cursor:default}
 .stageGrid small{display:block;font-size:.76em;border:0;padding:0;margin-top:.4em;color:inherit}
 #firstTrail{display:grid;grid-template-columns:minmax(0,1fr) 4.2em;align-items:center;gap:.25em;padding:.55em .35em;text-align:center}
-#firstTrail .stageCopy{display:grid;justify-items:center;gap:.1em}
-#firstTrail .stageCopy small{display:block;margin-top:.35em;font-size:.76em;color:inherit}
-#firstTrail .difficulty{display:block;font-size:.94em;letter-spacing:.1em;line-height:1.05}
+#firstTrail .stageCopy{display:grid;justify-items:center;gap:.12em;color:#fffdf2}
+#firstTrail .stageCopy strong{font-size:1.24em;font-weight:900;line-height:1.12;color:#fffdf2;text-shadow:0 .08em .14em #08352d}
+#firstTrail .difficulty{display:block;font-size:1.06em;letter-spacing:.1em;line-height:1.08}
 #firstTrail .difficultyOn{color:#ffd66e;text-shadow:0 .06em #5a381b,0 0 .3em #ffeb99}
 #firstTrail .difficultyOff{color:#8ba79c}
 #firstTrail .trailBadge{display:block;width:4.1em;aspect-ratio:1;object-fit:contain;justify-self:center;background:none;border:0;border-radius:0;padding:0;filter:drop-shadow(0 .13em .17em #062c29aa)}
