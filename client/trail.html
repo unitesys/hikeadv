@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><link rel="icon" type="image/png" sizes="180x180" href="../images/bluebird-icon.png"><link rel="apple-touch-icon" href="../images/bluebird-icon.png"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><title>硬漢嶺・立體步道｜青鳥趴趴走</title><link rel="stylesheet" href="style.css?v=1221q2">
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><link rel="icon" type="image/png" sizes="180x180" href="../images/bluebird-icon.png"><link rel="apple-touch-icon" href="../images/bluebird-icon.png"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><title>硬漢嶺・立體步道｜青鳥趴趴走</title><link rel="stylesheet" href="style.css?v=verify2">
 <body class="trail"><div class="game explorer">
 <canvas width="1280" height="720" aria-label="立體步道，拖曳轉向，WASD 移動"></canvas>
 <div class="badge"><div class="routeHead"><strong>硬漢嶺</strong><span id="climate"></span><span id="place">登山口</span></div><progress max="26" value="0"></progress><div id="mileage"><span>已走 <b>0</b></span><span>累計爬升 <b>0</b></span><span>累計下降 <b>0</b></span></div></div>
@@ -24,8 +24,8 @@
 <form id="auth"><label>電子郵件<input required type="email" name="email" autocomplete="username" maxlength="254"></label>
 <label>密碼<input type="password" name="password" required minlength="8" maxlength="128" autocomplete="current-password" placeholder="至少 8 個字元"></label>
 <label hidden id="nickname">玩家名稱<input name="name" maxlength="24" autocomplete="nickname"></label>
-<div>免郵件驗證。會員只保存信箱與玩家名稱，收藏由此瀏覽器的玩家共用。</div>
-<output role="alert"></output><button id="submitAuth">登入</button><button type="button" id="switchAuth">建立新玩家</button></form></dialog>
-<script src="sound.js"></script><script src="trail.js?v=1221q2"></script><script src="member.js?v=1"></script></body></html>
+<div>請驗證信箱後使用會員功能，訪客可直接遊玩。會員只保存信箱與玩家名稱，收藏由此瀏覽器的玩家共用。</div>
+<output role="alert"></output><button id="submitAuth">登入</button><button type="button" id="switchAuth">建立新玩家</button></form><section id="verify" hidden><strong>請驗證電子郵件</strong><span id="verifyAddress"></span><output role="status" id="verifyStatus"></output><button type="button" id="verified">已完成驗證</button><button type="button" id="resend">重寄驗證信</button><button type="button" id="stayGuest">繼續以訪客遊玩</button></section></dialog>
+<script src="sound.js"></script><script src="trail.js?v=1221q2"></script><script src="member.js?v=2"></script></body></html>
 
 

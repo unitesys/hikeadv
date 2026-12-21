@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-Hant"><head><meta charset="utf-8"><link rel="icon" type="image/png" sizes="180x180" href="../images/bluebird-icon.png"><link rel="apple-touch-icon" href="../images/bluebird-icon.png"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><title>青鳥趴趴走｜台灣山徑探險</title><link rel="stylesheet" href="style.css?v=1221q2"></head>
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><title>青鳥趴趴走｜台灣山徑探險</title><link rel="stylesheet" href="style.css?v=verify2"></head>
 <body class="summitHome">
 <div class="lobby">
 <h1><img src="../images/hike-lettering.png" alt="青鳥趴趴走"></h1>
@@ -18,8 +18,8 @@
 <form id="auth"><label>電子郵件<input required type="email" name="email" autocomplete="username" maxlength="254"></label>
 <label>密碼<input type="password" name="password" required minlength="8" maxlength="128" autocomplete="current-password" placeholder="至少 8 個字元"></label>
 <label hidden id="nickname">玩家名稱<input name="name" maxlength="24" autocomplete="nickname"></label>
-<div>免郵件驗證。會員只保存信箱與玩家名稱，收藏由此瀏覽器的玩家共用。</div>
-<output role="alert"></output><button id="submitAuth">登入</button><button type="button" id="switchAuth">建立新玩家</button></form></dialog>
-<dialog id="records"><button class="dismiss" aria-label="關閉">×</button><h2>會員說明</h2><p>使用電子郵件、密碼和玩家名稱註冊，免郵件驗證。關閉分頁後請重新登入。</p><p>照片和三角點牌由同一瀏覽器的玩家共用，無法跨裝置同步。請在遊戲內按 P 查看收藏。</p></dialog>
+<div>請驗證信箱後使用會員功能，訪客可直接遊玩。會員只保存信箱與玩家名稱，收藏由此瀏覽器的玩家共用。</div>
+<output role="alert"></output><button id="submitAuth">登入</button><button type="button" id="switchAuth">建立新玩家</button></form><section id="verify" hidden><strong>請驗證電子郵件</strong><span id="verifyAddress"></span><output role="status" id="verifyStatus"></output><button type="button" id="verified">已完成驗證</button><button type="button" id="resend">重寄驗證信</button><button type="button" id="stayGuest">繼續以訪客遊玩</button></section></dialog>
+<dialog id="records"><button class="dismiss" aria-label="關閉">×</button><h2>會員說明</h2><p>使用電子郵件、密碼和玩家名稱註冊。關閉分頁後請重新登入。</p><p>照片和三角點牌由同一瀏覽器的玩家共用，無法跨裝置同步。請在遊戲內按 P 查看收藏。</p></dialog>
 
-<script src="sound.js"></script><script src="home.js?v=fb1"></script><script src="member.js?v=1"></script></body></html>
+<script src="sound.js"></script><script src="home.js?v=fb1"></script><script src="member.js?v=2"></script></body></html>

@@ -545,3 +545,8 @@
 
 .lodge .stageGrid [data-stage][aria-pressed=true]{outline:.16em solid #ffbc42;outline-offset:-.12em}
 .lodge .stageGrid [data-stage][aria-pressed=false]{background:#466464}
+
+#auth[hidden],#auth label[hidden],#verify[hidden]{display:none!important}
+#verify:not([hidden]){display:grid;gap:.85em;margin-top:1em;overflow-wrap:anywhere}
+#verify #verified{background:#146653;color:white}
+#verify button:disabled{opacity:.6}
