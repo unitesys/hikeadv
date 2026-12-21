@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><title>青鳥趴趴走｜台灣山徑探險</title><link rel="stylesheet" href="style.css"></head>
+<body class="summitHome">
+<div class="lobby">
+<h1><img src="../images/hike-lettering.png" alt="青鳥趴趴走"></h1>
+<div class="strap">台 灣 山 徑 探 險</div>
+<div class="lodge">
+<div class="playerBar"><button id="account">登入／註冊</button><button id="history">登山紀錄</button></div>
+<div id="identity">線上訪客試玩 · 照片與三角點牌保存在此瀏覽器</div>
+<div class="heroes" aria-label="選擇登山者"><button data-hero="female" aria-pressed="true">女登山者</button><button data-hero="male" aria-pressed="false">男登山者</button></div>
+<div class="stageGrid"><button aria-pressed="true" id="firstTrail">無耳茶壺山<small>第一關 · 金瓜石</small></button><button disabled>七星山<small>尚未開放</small></button><button disabled>硬漢嶺<small>尚未開放</small></button></div>
+<button id="go">開始登山　▶</button>
+<div class="playerBar"><button id="guide" title="另開完整遊戲說明">遊戲說明</button><button id="audio">音量設定</button><button id="full">全螢幕</button></div>
+<output id="status" role="status"></output>
+</div></div>
+<dialog id="member"><button class="dismiss" aria-label="關閉">×</button><h2>玩家帳號</h2>
+<form id="auth"><label>電子郵件<input required type="email" name="email" autocomplete="username" maxlength="254"></label>
+<label>密碼<input type="password" name="password" required minlength="8" maxlength="128" autocomplete="current-password" placeholder="至少 8 個字元"></label>
+<label hidden id="nickname">玩家名稱<input name="name" maxlength="24" autocomplete="nickname"></label>
+<div>本機帳號，免郵件驗證。請使用專屬密碼。</div>
+<output role="alert"></output><button id="submitAuth">登入</button><button type="button" id="switchAuth">建立新玩家</button></form></dialog>
+<dialog id="records"><button class="dismiss" aria-label="關閉">×</button><h2>登山紀錄</h2><div id="stats"></div><div id="gallery"></div><div id="runs"></div></dialog>
+
+<script src="sound.js"></script><script src="home.js"></script></body></html>

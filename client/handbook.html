@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>青鳥趴趴走・完整遊戲說明</title><link rel="stylesheet" href="style.css"></head>
+<body class="fieldBook"><div class="fieldCard">
+<div class="fieldBanner"><h1>青鳥趴趴走・完整遊戲說明</h1><button type="button" data-dismiss aria-label="關閉說明">✕</button></div>
+<div class="fieldTabs" role="tablist" aria-label="遊戲說明分類">
+<button role="tab" id="tab-flow" aria-controls="flow" aria-selected="true" tabindex="0"><i aria-hidden="true" class="trailIcon art-map"></i>玩法與規則</button>
+<button role="tab" id="tab-controls" aria-controls="controls" aria-selected="false" tabindex="-1"><i aria-hidden="true" class="trailIcon art-poles"></i>操作與介面</button>
+<button role="tab" id="tab-starter" aria-controls="starter" aria-selected="false" tabindex="-1"><i aria-hidden="true" class="trailIcon art-pack"></i>新手開局建議</button>
+<button role="tab" id="tab-tips" aria-controls="tips" aria-selected="false" tabindex="-1"><i aria-hidden="true" class="trailIcon art-camera"></i>登山秘訣</button>
+</div>
+<section role="tabpanel" id="flow" aria-labelledby="tab-flow" tabindex="0">
+<h3>無耳茶壺山・五步完成一次登山</h3>
+<ol class="fieldFlow"><li><i aria-hidden="true" class="trailIcon art-pack"></i><h4>行前整備</h4>查看天氣，選衣物<br>用 500 元購買補給<strong>背包上限 12 kg</strong></li><li><i aria-hidden="true" class="trailIcon art-map"></i><h4>看圖選路</h4>從勸濟堂上石階<br>在岔路決定方向<strong>M 離線地圖</strong></li><li><i aria-hidden="true" class="trailIcon art-basket"></i><h4>途中補給</h4>採野果、補水分<br>留意體溫和天氣<strong>F 採集 · B 背包</strong></li><li><i aria-hidden="true" class="trailIcon art-chest"></i><h4>登錄山頂</h4>越過岩石與岩壁<br>取得茶壺山三角點牌<strong>I 登錄山頂</strong></li><li><i aria-hidden="true" class="trailIcon art-turn"></i><h4>安全返回</h4>轉身下山回勸濟堂<br>看到結算才算通關<strong>限時 20 分鐘</strong></li></ol>
+<div class="fieldCall">登頂是折返點。每次挑戰都要按 <kbd>I</kbd> 登錄，等上方任務變成「返回勸濟堂」再下山。即使已收藏三角點牌，這次也要登錄。</div>
+<div class="fieldGrid"><div><h4>怎樣才算完成？</h4>從「確認補給，開始登山」起算，必須在 <b>20 分鐘內</b>完成往返。打開地圖、背包、預報、衣著或收集箱時，遊戲暫停。只停在路邊，時間仍會繼續走。</div><div><h4>途中失敗怎麼辦？</h4>體力或水分歸零、體溫低於 <b>35°C</b>，或倒數結束都會失敗。點「重新整備」或按 <kbd>R</kbd> 回到行前畫面，再選一次裝備和補給。</div></div>
+<h3>看懂左上角的三條狀態條</h3>
+<div class="fieldTable"><table><thead><tr><th scope="col">狀態</th><th scope="col">警示時機</th><th scope="col">現在可以做什麼</th></tr></thead><tbody><tr><th scope="row">體力</th><td>低於 25</td><td>上坡、出手與受擊都會耗體力。先避開敵人，再用飯糰補充。</td></tr><tr><th scope="row">水分</th><td>低於 25</td><td>按 B 喝水。天熱時按 V 檢查是否穿太厚，減少額外耗水。</td></tr><tr><th scope="row">體溫</th><td>低於 35.6°C</td><td>按 V 提高保暖值，雨天加穿雨衣。先喝熱湯可回升 0.8°C。</td></tr></tbody></table></div>
+<h3>哪些紀錄會留下來？</h3>
+<div class="fieldGrid"><div><h4>登入後自動記錄</h4>首頁點「登入／註冊」→「建立新玩家」，填郵件、8 至 128 字元的密碼及玩家名稱，無須驗證郵件。也可在途中從齒輪登入。新拍的照片、新採集的物品與三角點牌都會記入本機會員資料。</div><div><h4>下次從哪裡開始？</h4>首頁「登山紀錄」可查看每次完成的關卡、日期與用時。採集數是累計紀錄，背包和所在位置不會帶到下一次。訪客照片與牌留在原瀏覽器，不會自動併入會員帳號。</div></div>
+</section>
+<section role="tabpanel" id="controls" aria-labelledby="tab-controls" tabindex="0" hidden>
+<h3>先看畫面，再試著走幾步</h3>
+<div class="fieldHud"><img src="../images/boy-preview.jpg" alt="茶壺山登山口實際畫面，左下為動作鍵，右下為移動搖桿"><div><h4>上方看狀態與任務</h4>左側顯示體力、水分、體溫。中央顯示天氣、所在路段、距離、累計爬升與下降、倒數及動作。<h4>下方用雙手操作</h4>左下大鍵揮杖，另外四鍵沿右上方排列。右手拖曳搖桿移動，放開即停。看底部的青鳥提醒，確認下一個目標。</div></div>
+<h3>移動、轉向與攀爬</h3>
+<div class="fieldTable"><table><thead><tr><th scope="col">鍵盤</th><th scope="col">觸控或滑鼠</th><th scope="col">用途</th></tr></thead><tbody><tr><th scope="row">W ／ S</th><td>搖桿上／下</td><td>前進或後退，也可用 ↑ ／ ↓。</td></tr><tr><th scope="row">A ／ D</th><td>搖桿左／右</td><td>保持面向橫移，走向岔路或靠近物品。</td></tr><tr><th scope="row">Q ／ E</th><td>兩個彎箭頭</td><td>向左或向右轉。也能用 ← ／ → 或拖曳場景。</td></tr><tr><th scope="row">空白鍵</th><td>持續轉向半圈</td><td>回頭。看 M 地圖的藍色箭頭確認方向。</td></tr><tr><th scope="row">I</th><td>登錄山頂</td><td>到達山頂才出現，按下後查看任務是否改為返程。</td></tr><tr><th scope="row">S ／ ↓</th><td>搖桿向下</td><td>下山進入岩石、岩壁時，角色自動面向山頂，後退下攀。</td></tr></tbody></table></div>
+<h3>左下動作鍵</h3>
+<div class="fieldTable"><table><thead><tr><th scope="col">動作</th><th scope="col">消耗</th><th scope="col">使用時機</th></tr></thead><tbody><tr><th scope="row">J 揮杖</th><td>體力 9</td><td>面向敵人，距離 2.45 m 內，命中減少 35 點威嚇值。</td></tr><tr><th scope="row">H 徒手</th><td>體力 14</td><td>距離 1.45 m 內命中減少 25 點威嚇值。</td></tr><tr><th scope="row">K 閃避</th><td>體力 8</td><td>配合方向鍵或搖桿閃開。未指定方向會往後退。</td></tr><tr><th scope="row">F 採集</th><td>背包空間</td><td>走近野菜、蕈類或野果，按採集鍵或點提示泡泡。</td></tr><tr><th scope="row">C 拍照</th><td>無</td><td>先點選附近的無害動物或花卉，再按相機。</td></tr></tbody></table></div>
+<h3>右上功能列</h3>
+<div class="fieldTable"><table><thead><tr><th scope="col">按鍵</th><th scope="col">功能</th><th scope="col">可以查看或調整</th></tr></thead><tbody><tr><th scope="row">Y</th><td>天氣查詢</td><td>分時預報與目前氣溫。</td></tr><tr><th scope="row">M</th><td>離線地圖</td><td>藍箭頭是目前位置及朝向，橘線是路線。</td></tr><tr><th scope="row">B</th><td>背包</td><td>查看重量、剩餘份數與效果，點「使用」補給。</td></tr><tr><th scope="row">V</th><td>衣著</td><td>選擇帶上山的衣物，查看保暖需求後點「套用設定」。</td></tr><tr><th scope="row">P</th><td>收集箱</td><td>切換自然照片與三角點牌，點照片可下載。</td></tr><tr><th scope="row">齒輪</th><td>設定</td><td>重新選關、登入帳號、音量設定及全螢幕。</td></tr></tbody></table></div>
+<div class="fieldCall">重新選關會離開本次挑戰。若只想安排行程或暫停，請開啟地圖。手機全螢幕依瀏覽器支援而定。</div>
+</section>
+<section role="tabpanel" id="starter" aria-labelledby="tab-starter" tabindex="0" hidden>
+<h3>第一次上茶壺山，怎麼準備？</h3>
+<ol class="fieldSteps"><li><h4>選角色，看預報</h4>在首頁選男或女登山者，點「開始登山」。行前頁左側列出從早到晚的天氣，右側勾選免費裝備。只有無耳茶壺山已開放。</li>
+<li><h4>先帶雨衣，別急著穿厚外套</h4>保留預設的登山杖和防風外套，另勾雨衣、保暖手套。雨衣與手套勾選後會直接穿上，晴天出發可按 V 調輕，遇雨再穿回。</li>
+<li><h4>選「均衡」，再多帶一瓶水</h4>按飲用水旁的「＋」一次。飯糰 2、水 4、熱湯 1，共 <b>245 元</b>，剩 255 元。配合上面的裝備，總重約 <b>6.40 kg</b>，移動體力消耗約 ×1.12。</li>
+<li><h4>出發前再看一次總重</h4>確認金額與剩餘空間，再按「確認補給，開始登山」。裝備免費但有重量，背包超過 4 kg 後，每增加 1 kg，移動體力消耗增加 5%。</li></ol>
+<h3>三種補給組合</h3>
+<div class="fieldTable"><table><thead><tr><th scope="col">組合</th><th scope="col">飯糰／水／熱湯</th><th scope="col">金額</th><th scope="col">適合的玩法</th></tr></thead><tbody><tr><th scope="row">輕裝</th><td>2 ／ 3 ／ 0</td><td>155 元</td><td>想自己加購，先從低重量開始。</td></tr><tr><th scope="row">均衡</th><td>2 ／ 3 ／ 1</td><td>220 元</td><td>第一次走完整條路，預留一碗熱湯。</td></tr><tr><th scope="row">暖身</th><td>1 ／ 2 ／ 2</td><td>220 元</td><td>需要更多熱湯，留意水和主食的數量。</td></tr></tbody></table></div>
+<div class="fieldCall">先選組合再按「＋」。重新選組合會清除額外加購的份數。「－」只能扣掉加購的部分。</div>
+<h3>補給品與採集物效果</h3>
+<div class="fieldTable"><table><thead><tr><th scope="col">物品</th><th scope="col">每份重量</th><th scope="col">取得方式</th><th scope="col">使用效果</th></tr></thead><tbody><tr><th scope="row">飯糰</th><td>0.18 kg</td><td>40 元</td><td>體力 +30、體溫 +0.3°C</td></tr><tr><th scope="row">飲用水</th><td>0.60 kg</td><td>25 元</td><td>水分 +35</td></tr><tr><th scope="row">熱湯</th><td>0.35 kg</td><td>65 元</td><td>體力 +15、水分 +10、體溫 +0.8°C</td></tr><tr><th scope="row">野菜</th><td>0.12 kg</td><td>採集</td><td>體力 +12、體溫 +0.2°C</td></tr><tr><th scope="row">蕈類</th><td>0.08 kg</td><td>採集</td><td>體力 +18、體溫 +0.4°C</td></tr><tr><th scope="row">野果</th><td>0.10 kg</td><td>採集</td><td>體力 +8、水分 +12</td></tr></tbody></table></div>
+<div class="fieldCall">背包最多 12 kg。體力、水分最高 100，體溫最高 37°C。若按鈕顯示「已滿」，先留著，等需要時再使用。</div>
+</section>
+<section role="tabpanel" id="tips" aria-labelledby="tab-tips" tabindex="0" hidden>
+<h3>茶壺山路線與折返重點</h3>
+<div class="fieldCall">勸濟堂 → 石階路 → 浪漫公路 → 觀景平台 → 朝寶亭 → 岩石區 → 拉繩岩壁 → 山頂。回程記得沿步道走回勸濟堂。</div>
+<div class="fieldGrid"><div><h4>岔路先選方向</h4>在浪漫公路附近按 M 看路。左側山徑有凶狠野狗，想保留體力就提早向右走海景線。第二處岔路沿山腰前進，往朝寶亭匯合。</div><div><h4>下山時看到山頂？</h4>這是下攀視角。角色會面向岩壁，請放開前進，按住 S 或把右搖桿往下拉。離開攀爬區後，確認藍箭頭方向再繼續。</div><div><h4>走到岩壁前卡住</h4>先往中央黃繩靠攏，再持續前進。石階會自動抬腿，半身高的岩石會改成攀爬，到了岩壁會拉繩，不需要另找跳躍鍵。</div><div><h4>預留回程時間</h4>看中央倒數，別把 20 分鐘全用在登頂。第一次挑戰可把剩下 10 分鐘當成檢查點，確認自己距離山頂多遠、還有多少水。</div></div>
+<h3>看天氣換衣物</h3>
+<div class="fieldTable"><table><thead><tr><th scope="col">遊戲時間</th><th scope="col">預報</th><th scope="col">山頂至登山口</th></tr></thead><tbody><tr><th scope="row">08:00</th><td>晴朗</td><td>19–23°C</td></tr><tr><th scope="row">10:00</th><td>濃霧</td><td>16–20°C</td></tr><tr><th scope="row">12:00</th><td>陣雨</td><td>14–18°C</td></tr><tr><th scope="row">15:00</th><td>放晴</td><td>18–22°C</td></tr><tr><th scope="row">17:00</th><td>濃霧</td><td>13–17°C</td></tr></tbody></table></div>
+<div class="fieldCall">按 V 比較「保暖」與「需求」。輕薄上衣、防風外套、羽絨衣分別提供 0、2、6 點，雨衣與手套各加 1 點。淋雨未穿雨衣會多需要 3 點保暖。若衣物呈灰色，表示本次沒帶。</div>
+<h3>遇敵、拍照與採集</h3>
+<div class="fieldGrid"><div><h4>先繞路，再考慮回擊</h4>點選野狗看攻擊力。接近時留意撲擊倒數，快撲來時按 K，再面向牠按 J。威嚇值降到 0 就會退走。若想脫離，拉開到 4.4 m 以外。</div><div><h4>出手前看距離</h4>揮杖比徒手打得遠，也比較省力。若體力只剩 9 點，就無法再揮杖。凶狠野狗撲中一次會扣 22 點體力，避免讓體力降到警戒才補。</div><div><h4>想拍照卻沒有反應</h4>先遠離戰鬥，點選無害動物或花卉。距離約 0.56 至 6 m、目標在畫面內且沒被遮住時，看到「拍照 C」再拍。過近就後退一步。</div><div><h4>收滿 13 種自然照片</h4>找橘貓、三花貓、黑貓、黃金獵犬、邊境牧羊犬、黃喉貂、穿山甲、山羌、帝雉，再找台灣百合、金毛杜鵑、玉山石竹和玉山杜鵑。同種只保留最新一張。</div><div><h4>採集鍵為什麼變暗？</h4>靠近畫面內的野菜、蕈類或野果，距離小於 1.95 m 時按 F。若超過重量上限，先使用需要的補給，騰出空間。拍照用的花卉不屬於可採集的食物。</div><div><h4>登頂後看不到通關紀錄</h4>按 P 確認三角點牌，再看中央是否顯示「返回勸濟堂」。有牌代表到過山頂，登入並在限時內返回登山口，才會在會員登山紀錄留下這次用時。</div></div>
+<div class="fieldCall">本頁數值、預報、路線與動植物皆為遊戲設定，僅供遊戲使用。</div>
+</section>
+<div class="fieldBottom">青鳥趴趴走　•　台灣山徑探險<button data-dismiss>知道了</button></div>
+</div><script src="handbook.js"></script></body></html>
