@@ -310,7 +310,7 @@
 .explorer #tools #utilitySettings .links :is(button,a){display:flex;align-items:center;gap:.6em}
 .explorer #tools .links .trailIcon{width:1.55em}
 .explorer .keys button .trailIcon{width:2.85cqw}
-.explorer .keys [data-key=e] .trailIcon{transform:scaleX(-1)}
+.explorer .keys .shiftArrow{display:block;pointer-events:none;font-size:3cqw;font-weight:1000;line-height:1;color:#fff0ba;text-shadow:0 .11cqw .07cqw #8b4f18,0 .25cqw .22cqw #173a32}
 #stick i:before{background:linear-gradient(120deg,#fff9ca 49%,#ffbb37 50%)}
 #thumb{border:0;background:none;box-shadow:none}
 #thumb:after{content:"";position:absolute;inset:-12%;width:124%;--x:100%;--y:66.667%;filter:drop-shadow(0 .35cqw .25cqw #14281a88)}
