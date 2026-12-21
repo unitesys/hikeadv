@@ -6,7 +6,7 @@
 <h1><img src="../images/hike-lettering.png" alt="青鳥趴趴走"></h1>
 <div class="strap">台 灣 山 徑 探 險</div>
 <div class="lodge">
-<div class="playerBar"><button id="account">登入／註冊</button><button id="history">登山紀錄</button></div>
+<div class="playerBar"><button id="account" disabled>登入／註冊</button><button id="history">會員說明</button></div>
 <div id="identity">線上訪客試玩 · 照片與三角點牌保存在此瀏覽器</div>
 <div class="heroes" aria-label="選擇登山者"><button data-hero="female" aria-pressed="true">女登山者</button><button data-hero="male" aria-pressed="false">男登山者</button></div>
 <div class="stageGrid"><button aria-pressed="true" id="firstTrail" data-stage="teapot"><span class="stageCopy"><strong>無耳茶壺山</strong><span class="difficulty" role="img" aria-label="難易度 3 顆星，滿分 5 顆"><span class="difficultyOn">★★★</span><span class="difficultyOff">☆☆</span></span></span><img class="trailBadge" src="../images/teapot-badge.png" alt="登頂可收集的無耳茶壺山三角點牌"></button><button aria-pressed="false" id="secondTrail" data-stage="qixing"><span class="stageCopy"><strong>七星山</strong><span class="difficulty" role="img" aria-label="難易度 3 顆星，滿分 5 顆"><span class="difficultyOn">★★★</span><span class="difficultyOff">☆☆</span></span></span><img class="trailBadge" src="../images/qixing-badge.png" alt="登頂可收集的七星山三角點牌"></button><button disabled>硬漢嶺<small>尚未開放</small></button></div>
@@ -18,8 +18,8 @@
 <form id="auth"><label>電子郵件<input required type="email" name="email" autocomplete="username" maxlength="254"></label>
 <label>密碼<input type="password" name="password" required minlength="8" maxlength="128" autocomplete="current-password" placeholder="至少 8 個字元"></label>
 <label hidden id="nickname">玩家名稱<input name="name" maxlength="24" autocomplete="nickname"></label>
-<div>訪客試玩版不提供會員登入；照片與三角點牌保存在此瀏覽器。</div>
+<div>免郵件驗證。會員只保存信箱與玩家名稱，收藏由此瀏覽器的玩家共用。</div>
 <output role="alert"></output><button id="submitAuth">登入</button><button type="button" id="switchAuth">建立新玩家</button></form></dialog>
-<dialog id="records"><button class="dismiss" aria-label="關閉">×</button><h2>登山紀錄</h2><div id="stats"></div><div id="gallery"></div><div id="runs"></div></dialog>
+<dialog id="records"><button class="dismiss" aria-label="關閉">×</button><h2>會員說明</h2><p>使用電子郵件、密碼和玩家名稱註冊，免郵件驗證。關閉分頁後請重新登入。</p><p>照片和三角點牌由同一瀏覽器的玩家共用，無法跨裝置同步。請在遊戲內按 P 查看收藏。</p></dialog>
 
-<script src="sound.js"></script><script src="home.js?v=1221q2"></script></body></html>
+<script src="sound.js"></script><script src="home.js?v=fb1"></script><script src="member.js?v=1"></script></body></html>
