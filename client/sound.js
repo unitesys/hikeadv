@@ -31,7 +31,17 @@
  window.chime=kind=>{
   if(!ctx)return
   const t=ctx.currentTime,v=pref('effects')*.14
-  if(kind==='win'||kind==='find')[523,659,784,...(kind==='win'?[1047,1318]:[])].forEach((f,i)=>note(f,t+i*.12,.65,v))
+  if(kind.startsWith('ambush')){
+   const voice=Number(kind.slice(-1))
+   if(voice===0)[880,1175,880].forEach((f,i)=>note(f,t+.46+i*.105,.14,v*.65,'sine',f*.78))
+   if(voice===1)[130,106,80].forEach((f,i)=>note(f,t+.45+i*.1,.32,v*.86,'triangle',48))
+   if(voice===2)[587,698,523].forEach((f,i)=>note(f,t+.44+i*.19,.42,v*.55,'sine',f*.91))
+   for(const delay of [0,.24]){
+    note(640,t+delay,.22,v*1.15,'triangle',1040)
+    note(320,t+delay,.22,v*.55,'sine',520)
+   }
+  }
+  else if(kind==='win'||kind==='find')[523,659,784,...(kind==='win'?[1047,1318]:[])].forEach((f,i)=>note(f,t+i*.12,.65,v))
   else if(kind==='step')note(110,t,.09,v*.23,'triangle',58)
   else if(kind==='lost')note(330,t,.75,v,'triangle',82)
   else if(kind==='camera'){note(1200,t,.06,v);note(850,t+.07,.06,v)}
