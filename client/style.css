@@ -642,3 +642,6 @@
 #playStats tfoot{background:#dfeddf;color:#10483f;font-weight:800}
 @media(max-width:480px){#playStats{padding:12px}#playStats tbody img{display:none}}
 #playStats #refreshStats{width:100%;background:#ffca60;color:#493010;padding:.55em}
+
+#brief #depart[hidden]{display:none!important}
+#brief #sceneLoading{padding:.8em;background:#e5efdf;color:#15564b;text-align:center;border-radius:.7em}
