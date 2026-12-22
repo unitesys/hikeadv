@@ -336,7 +336,7 @@
 
 
 .explorer #moves button:active:not(:disabled){transform:scale(.93);filter:brightness(1.13)}
-.explorer #msg{bottom:4%;left:50%;transform:translateX(-50%);max-width:49%;white-space:normal;text-align:center;justify-content:center;width:max-content;font-size:1.3cqw}
+.explorer #msg{bottom:4%;left:50%;transform:translateX(-50%);max-width:51%;white-space:nowrap;display:block;overflow-x:auto;text-align:center;width:max-content;font-size:min(1.3cqw,var(--hint-size,1.3cqw))}
 .explorer #tools{display:flex;align-items:flex-start;justify-content:flex-end;gap:.48cqw;right:1.35%;width:auto;z-index:3}
 .explorer #tools>button,.explorer #tools #utilitySettings>summary{display:grid;place-items:center;padding:0!important;width:4.5cqw;height:4.5cqw;position:relative;border-radius:1.36cqw;border:.12cqw solid #fffc;box-shadow:0 .23cqw .6cqw #11393142;cursor:pointer}
 .explorer #tools>button[hidden]{display:none}
@@ -346,7 +346,7 @@
 .explorer #tools #utilitySettings .links :is(button,a){font-size:1.35cqw;padding:.6em}
 .explorer #tools kbd,.explorer #moves kbd{position:absolute;right:-.2cqw;bottom:-.15cqw;border-radius:.45cqw;background:#112e2e;color:#fff;border:1px solid #fffa;font:700 1cqw/1.3 Arial;padding:0 .32cqw}
 .explorer #moves kbd{right:-.18cqw;top:-.16cqw;bottom:auto}
-@media(pointer:coarse),(max-width:800px){.explorer #moves kbd,.explorer #tools kbd{display:none}.explorer #msg{font-size:1.6cqw}.explorer #moves button{font-size:1.45cqw}.explorer #tools #utilitySettings .links{width:17cqw}.explorer #tools #utilitySettings .links :is(button,a){font-size:1.8cqw}}
+@media(pointer:coarse),(max-width:800px){.explorer #moves kbd,.explorer #tools kbd{display:none}.explorer #msg{font-size:min(1.6cqw,var(--hint-size,1.6cqw))}.explorer #moves button{font-size:1.45cqw}.explorer #tools #utilitySettings .links{width:17cqw}.explorer #tools #utilitySettings .links :is(button,a){font-size:1.8cqw}}
 
 /* 步道資訊列與共用立體圖示 */
 .explorer .routeHead{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;white-space:nowrap}
@@ -602,7 +602,7 @@
 #verify button:disabled{opacity:.6}
 
 #inventory .drinkIcon{width:1.5em;height:1.5em;vertical-align:middle}
-#brief .drinkEffect{display:block;color:#106354;font-weight:700}
+#brief #extras .drinkEffect{display:inline;margin-left:.4em;color:#106354;font-weight:700}
 
 #venomStatus[hidden]{display:none!important}
 #venomStatus{position:absolute;left:2%;top:33%;z-index:2;font-size:clamp(11px,1.35cqw,22px);padding:.48em .85em;border-radius:2em;border:.12em solid #ffe098;background:#65391a;color:#fff3bc;font-weight:800;box-shadow:0 .15em .35em #28133555}
