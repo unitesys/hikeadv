@@ -630,10 +630,15 @@
 .lodge .copyright-footer #showStats{display:inline-flex;align-items:center;gap:.3em;color:inherit;background:none;padding:.4em 0;font:inherit;text-decoration:underline;text-underline-offset:.18em;box-shadow:none}
 #showStats svg{width:1.25em;height:1.25em}
 #playStats output,#playStats p{font-size:.88em;color:#48685d}
-#playStats .playTotal{margin:.75em 0;padding:.55em;text-align:center;border-radius:.85em;background:linear-gradient(120deg,#23796d,#10483f);color:white}
-#playStats .playTotal strong{color:#ffdc85;font-size:1.9em;margin:0 .22em;font-variant-numeric:tabular-nums}
-.playStage{display:flex;align-items:center;gap:.55em;padding:.35em 0;border-bottom:1px solid #dbdcca}
-.playStage img{width:2.35em}
-.playStage b{margin-left:auto;font-variant-numeric:tabular-nums}
-#playStats p{margin:.75em 0}
+#playStats{width:min(94vw,38em);max-height:90dvh;overflow:auto;box-sizing:border-box}
+#playStats output,#playStats p{display:block;position:static;transform:none;white-space:normal;line-height:1.5;margin:.8em 0;text-align:left;width:auto;max-width:none;padding:0;background:none}
+#playStats .statsScroll{overflow:auto;border-radius:.8em}
+#playStats table{width:100%;border-collapse:collapse;text-align:center;white-space:nowrap;font-size:clamp(12px,2.4vw,18px);font-variant-numeric:tabular-nums}
+#playStats th,#playStats td{padding:.8em .32em}
+#playStats thead{background:#16594e;color:white}
+#playStats tbody th{text-align:left}
+#playStats tbody tr{border-bottom:1px solid #dbdcca}
+#playStats tbody img{width:2.25em;height:2.25em;object-fit:contain;vertical-align:middle;margin-right:.45em}
+#playStats tfoot{background:#dfeddf;color:#10483f;font-weight:800}
+@media(max-width:480px){#playStats{padding:12px}#playStats tbody img{display:none}}
 #playStats #refreshStats{width:100%;background:#ffca60;color:#493010;padding:.55em}
