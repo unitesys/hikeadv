@@ -64,7 +64,7 @@
 #tools button{gap:.55em;justify-content:center;border:1px solid #fff5;background:#113832ed}
 #tools button:hover{background:#215c4e;color:white}
 #tools #mini{flex-wrap:wrap;padding:.4em .4em .64em}
-#tools #bag{background:#ffe098;color:#343622}
+
 #tools kbd{font:bold .82em Arial;border:1px solid currentColor;border-radius:.35em;padding:.13em .34em}
 
 #tools .chart,#atlas .chart{width:100%;height:100%;stroke:none;display:block}
@@ -396,8 +396,9 @@
 .summitHome{min-height:100dvh;display:grid;place-items:center;background:#74d3ee url("../images/hike-home.png") center/cover fixed no-repeat;font-family:"Microsoft JhengHei",sans-serif;color:#143f3c}
 .lobby{width:clamp(400px,44vw,650px);max-width:95vw;text-align:center;padding:2vh 0;font-size:clamp(14px,min(1.4vw,2.4vh),21px);font-weight:bold}
 .lobby h1{width:min(82%,62dvh);margin:0 auto;line-height:1}
-.lobby h1 img{display:block;width:100%;height:auto;background:none;border-radius:0;filter:drop-shadow(0 3px 3px #10333155)}
-.strap{margin:.1em auto .85em;background:#11574de8;color:#fff9d8;width:max-content;padding:.32em 1.8em;border-radius:2em}
+.titlePalette{position:absolute}
+.lobby h1 img{display:block;width:100%;height:auto;background:none;border-radius:0;filter:url("#summitGold") drop-shadow(0 3px 3px #10585155)}
+.strap{margin:.1em auto .85em;background:#0d504d;color:#ffdf93;width:max-content;padding:.32em 1.8em;border-radius:2em}
 .lodge,.summitHome dialog,.soundBox{background:#fff9e9;color:#15473e;border:.22em solid #ffe5a2;border-radius:1.55em;padding:1em 1.35em;box-shadow:0 .3em #995521,0 .7em 2em #13363260}
 .lodge{display:grid;gap:.78em}
 .lodge button,.summitHome dialog button,.soundBox button{display:block;font:inherit;font-weight:800;border-radius:.82em;background:#e0efdf;padding:.55em .75em}
