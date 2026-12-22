@@ -611,3 +611,11 @@
 #healthEdge.poisoned{box-shadow:inset 0 0 5cqw #9229b488}
 @media(max-width:760px){#venomStatus{top:36%;font-size:1.7cqw}}
 #venomStatus.urgent{background:#a21e21;color:#fff;border-color:#ffcf77}
+
+.playerBar.signedIn{grid-template-columns:repeat(3,1fr)}
+#editProfile[hidden]{display:none}
+#profileEditor form{display:grid;gap:.75em;margin-top:1em}
+#profileEditor input{display:block;width:100%;font:inherit;margin-top:.4em;padding:.65em;border:1px solid #9bbbaf;border-radius:.65em}
+#profileEditor output{color:#9a3218}
+#profileEditor output:empty{display:none}
+.playerBar.signedIn+#identity{font-weight:bold;color:#11574d}
