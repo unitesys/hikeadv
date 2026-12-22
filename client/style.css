@@ -127,7 +127,14 @@
 
 .explorer .badge:has(#mileage){width:34%;padding:.45em .85em;font-size:1.2cqw;pointer-events:none}
 #mileage{grid-column:1/-1;display:flex;justify-content:space-between;gap:.35em;font-size:1.08cqw;font-variant-numeric:tabular-nums}
-#mileage b{color:#ffe39c}
+#mileage{font-family:"Microsoft JhengHei","PingFang TC",sans-serif;font-weight:600;letter-spacing:normal;white-space:nowrap}
+#mileage span,#mileage b{font:inherit;letter-spacing:inherit;color:#ffe39c}
+@media (max-width:960px),(pointer:coarse){
+ .explorer .badge:has(#mileage){width:31%;padding:.34cqw .58cqw;row-gap:.3cqw;font-size:1.13cqw;line-height:1.2}
+ .explorer .badge .routeHead #climate{padding:.07em .4em;font-size:1.05cqw;line-height:1.35}
+ .explorer .badge #mileage,.explorer.teapot .badge #task{font-size:1.08cqw}
+ .explorer .badge progress{height:.28cqw}
+}
 
 .explorer .links #modeLink{display:inline-flex;color:#ffdf92}
 #trNote{grid-column:1/-1;font-size:1cqw;text-align:center;color:#bdf5ce}
@@ -619,3 +626,14 @@
 #profileEditor output{color:#9a3218}
 #profileEditor output:empty{display:none}
 .playerBar.signedIn+#identity{font-weight:bold;color:#11574d}
+
+.lodge .copyright-footer #showStats{display:inline-flex;align-items:center;gap:.3em;color:inherit;background:none;padding:.4em 0;font:inherit;text-decoration:underline;text-underline-offset:.18em;box-shadow:none}
+#showStats svg{width:1.25em;height:1.25em}
+#playStats output,#playStats p{font-size:.88em;color:#48685d}
+#playStats .playTotal{margin:.75em 0;padding:.55em;text-align:center;border-radius:.85em;background:linear-gradient(120deg,#23796d,#10483f);color:white}
+#playStats .playTotal strong{color:#ffdc85;font-size:1.9em;margin:0 .22em;font-variant-numeric:tabular-nums}
+.playStage{display:flex;align-items:center;gap:.55em;padding:.35em 0;border-bottom:1px solid #dbdcca}
+.playStage img{width:2.35em}
+.playStage b{margin-left:auto;font-variant-numeric:tabular-nums}
+#playStats p{margin:.75em 0}
+#playStats #refreshStats{width:100%;background:#ffca60;color:#493010;padding:.55em}
