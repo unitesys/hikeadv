@@ -1,0 +1,18 @@
+/* 沿用一版所有選單與欄位，僅套用青綠山水外觀。 */
+body.summitHome{background:linear-gradient(#fff6e526,#10342f33),url('../images/paper-ridge.png') center/cover fixed}
+.lodge,.summitHome dialog,.trail dialog,#brief,#teaEnd{background-color:#fcf4e2;color:#163f3a;border-color:#ccae73;border-radius:1em;box-shadow:0 .42em 0 #805731,0 1em 3em #132e3459}
+.lodge #go,#brief #depart{background:linear-gradient(#cc572d,#9c321b);color:#fff8df;border-color:#e4ac64;text-shadow:0 1px #53271b}
+.summitHome .lobby>h1 img{filter:drop-shadow(0 2px 4px #14333250)}
+#brief{background:linear-gradient(90deg,#fff9e9 0%,#f8efd9 51%,#e9d8b9 53%,#fbf2df 55%,#fff9ea 100%)}
+#brief .teaGrid>section>img{border:5px solid #fffdf5;box-shadow:0 3px 10px #6144263b;filter:saturate(.82)}
+#brief h2,#brief h3,.teaHead strong,.explorer .routeHead strong{font-family:"DFKai-SB",serif}
+.explorer .badge,.explorer #vitals,.explorer #msg{background:#103c38df;border:1px solid #d4be84ad;color:#fff8db}
+.explorer #tools>button,.explorer #moves button{background:linear-gradient(#396355,#123833ed);color:#fff4d8;border-color:#d4b477}
+@media(max-width:740px){#brief{background:#fff7e6}}
+
+@media(prefers-reduced-motion:no-preference){
+body.summitHome{animation:landscape 35s infinite alternate ease-in-out}
+@keyframes landscape{from{background-position:25% center}to{background-position:75% center}}
+}
+#brief .teaHead{border-bottom:1px solid #c4ac76;padding-bottom:.45em;margin-bottom:.5em}
+#brief .teaHead h2{color:#163c34}
