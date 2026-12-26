@@ -16,3 +16,13 @@ body.summitHome{animation:landscape 35s infinite alternate ease-in-out}
 }
 #brief .teaHead{border-bottom:1px solid #c4ac76;padding-bottom:.45em;margin-bottom:.5em}
 #brief .teaHead h2{color:#163c34}
+
+
+/* 山怪警報留出中央的撲擊與退避視野。 */
+#spiritWarning{top:16.5%;padding:.3cqw 1.45cqw .68cqw;border-radius:.68cqw;background:linear-gradient(105deg,#210f1af7,#592224f5);font-size:1.35cqw;line-height:1.27;border:.12cqw solid #ffcc83;box-shadow:0 .35cqw 1cqw #08081099}
+#spiritWarning strong{font-size:2.05cqw;letter-spacing:.09em}
+#spiritWarning em{height:.36cqw}
+#spiritWarning[data-kind="0"]{background:linear-gradient(110deg,#082422,#214338)}
+#spiritWarning[data-kind="2"]{background:linear-gradient(110deg,#20152d,#54213c)}
+.game:has(#spiritWarning:not([hidden])) canvas{filter:brightness(.82) saturate(.86)}
+.game:has(#spiritWarning:not([hidden])):after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 50%,transparent 21%,#120b2244 53%,#0e071be6);z-index:1}

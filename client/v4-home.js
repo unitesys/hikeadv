@@ -16,11 +16,11 @@ $('#guide').onclick=()=>{
  if(book)book.focus()
  else location.href='handbook.html'
 }
-let stage='qixing'
+let stage='teapot'
 for(const btn of document.querySelectorAll('[data-stage]'))btn.onclick=()=>{
  stage=btn.dataset.stage
  for(const b of document.querySelectorAll('[data-stage]'))b.setAttribute('aria-pressed',String(btn===b))
 }
-document.querySelector('[data-stage=qixing]').click()
+document.querySelector('[data-stage=teapot]').click()
 $('#go').onclick=()=>location.href='v4-trail.html?'+stage
 window.onpageshow=e=>{if(e.persisted)location.reload()}
