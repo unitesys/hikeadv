@@ -5,7 +5,7 @@ body.summitHome{background:linear-gradient(#fff6e526,#10342f33),url('../images/p
 .summitHome .lobby>h1 img{filter:drop-shadow(0 2px 4px #14333250)}
 #brief{background:linear-gradient(90deg,#fff9e9 0%,#f8efd9 51%,#e9d8b9 53%,#fbf2df 55%,#fff9ea 100%)}
 #brief .teaGrid>section>img{border:5px solid #fffdf5;box-shadow:0 3px 10px #6144263b;filter:saturate(.82)}
-#brief h2,#brief h3,.teaHead strong,.explorer .routeHead strong{font-family:"DFKai-SB",serif}
+.explorer .routeHead strong{font-family:"DFKai-SB",serif}
 .explorer .badge,.explorer #vitals,.explorer #msg{background:#103c38df;border:1px solid #d4be84ad;color:#fff8db}
 .explorer #tools>button,.explorer #moves button{background:linear-gradient(#396355,#123833ed);color:#fff4d8;border-color:#d4b477}
 @media(max-width:740px){#brief{background:#fff7e6}}
@@ -26,3 +26,83 @@ body.summitHome{animation:landscape 35s infinite alternate ease-in-out}
 #spiritWarning[data-kind="2"]{background:linear-gradient(110deg,#20152d,#54213c)}
 .game:has(#spiritWarning:not([hidden])) canvas{filter:brightness(.82) saturate(.86)}
 .game:has(#spiritWarning:not([hidden])):after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 50%,transparent 21%,#120b2244 53%,#0e071be6);z-index:1}
+
+
+/* 整備手帳沿用同一字型，摘要常駐，說明由玩家展開。 */
+#brief,#brief *{font-family:"Microsoft JhengHei","PingFang TC","Noto Sans TC",sans-serif}
+#brief .gearHelp{background:transparent;padding:0;margin:.45em 0 .75em}
+#brief .gearHelp summary{display:flex;align-items:center;gap:.6em;padding:.5em .75em;color:#165b50;background:#f2ecdb;border:1px solid #d5c8aa;border-radius:.65em;font-size:1.05em}
+#brief .gearHelp summary::-webkit-details-marker{display:none}
+#brief .gearHelp summary::after{content:"";width:.48em;height:.48em;margin-left:auto;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-.12em) rotate(45deg)}
+#brief .gearHelp[open] summary::after{transform:translateY(.12em) rotate(225deg)}
+#brief .gearHelp p{font-size:1em}
+#brief #extras>div{gap:.42em;line-height:1.5}
+#brief #extras>div>span{display:flex;align-items:baseline;gap:.32em;flex-wrap:wrap}
+#brief #extras .drinkEffect{margin:0}
+#brief #extras button{flex-shrink:0}
+#brief #extras b{min-width:1.35em;text-align:center}
+#brief #extras small{white-space:nowrap}
+#brief #extras>div>span small{font-size:.8em}
+#brief #plans button{padding:.43em .65em}
+@media(max-width:760px){#brief #extras>div{gap:.22em}#brief #plans button{padding:.45em .32em}}
+
+
+#brief .teaHead{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:.5em}
+#brief .teaHead nav{justify-self:end}
+#brief .teaHead #depart{margin:0;width:auto;padding:.62em 1.2em}
+@media(min-width:561px) and (max-width:760px){
+ #brief .teaHead h1{font-size:1.5em}
+ #brief .teaHead small{letter-spacing:0;font-size:.76em}
+ #brief .teaHead #depart{font-size:1em;padding:.6em}
+}
+@media(max-width:560px){
+ #brief .teaHead{grid-template-columns:1fr auto}
+ #brief .teaHead #depart{grid-area:2/1/3/3;width:100%}
+}
+#panel[data-kind="map"]:has(.teaRoute){width:min(94vw,1050px,calc(98dvh - 106px));box-sizing:border-box;padding:.55em;font-size:clamp(13px,2dvh,18px);touch-action:pan-x pan-y pinch-zoom}
+#panel #atlas #bigmap.teaRoute{height:auto;overflow:auto;margin:.45em 0;touch-action:pan-x pan-y pinch-zoom}
+.routeSheet{position:relative}
+.expanded .routeSheet{min-width:1640px}
+.routeSheet img,.routeSheet svg{display:block;width:100%;height:auto}
+.routeSheet svg{position:absolute;inset:0;stroke:none;fill:none;pointer-events:none}
+#atlas:has(.teaRoute) #elevation{height:auto;stroke:none;fill:#173f39;font:bold 19px sans-serif;background:#faf8ef}
+#atlas:has(.teaRoute) .legend{white-space:normal;height:auto}
+@media(max-width:620px){#atlas:has(.teaRoute) #elevation{font-size:25px}}
+#panel[data-kind="map"]:has(.teaRoute) .panelHead{margin:0;min-height:2.6em;gap:.5em}
+#panel[data-kind="map"]:has(.teaRoute) .panelHead small{margin-right:auto}
+#panel[data-kind="map"]:has(.teaRoute) .panelHead button{margin:0;padding:.52em .8em}
+#atlas:has(.teaRoute) .legend{padding:0}
+#atlas:has(.teaRoute) #altitude{margin:.32em 0;padding:.25em}
+#panel:has(.teaRoute.expanded)[data-kind="map"]{width:min(94vw,1200px)}
+#panel #atlas #bigmap.teaRoute.expanded{max-height:calc(90dvh - 5em)}
+@media(max-height:540px) and (orientation:landscape){
+ #panel[data-kind="map"]:has(.teaRoute){width:min(94vw,calc(115dvh + 170px))}
+ #atlas:has(.teaRoute:not(.expanded)):not([hidden]){display:grid;grid-template-columns:minmax(0,1fr) 38%;column-gap:.7em;align-items:center;grid-template-rows:1fr auto 1fr}
+ #panel #atlas #bigmap.teaRoute:not(.expanded){grid-row:1/4;margin:0}
+ #atlas:has(.teaRoute) .legend{align-self:end}
+ #atlas:has(.teaRoute) #elevation{align-self:start;font-size:24px}
+}
+#panel:not([data-kind=map]) #routeZoom{display:none}
+
+#eastCard:not([hidden]){display:flex;align-items:center;gap:4%;padding:1em;margin-top:.8em;border:1px solid #9ab4b1;border-radius:1em;background:linear-gradient(135deg,#fff4cf,#d6e8ef);line-height:1.6}
+#eastCard img{width:48%;max-height:42dvh}
+#eastCard h3{margin:.2em 0;font-size:1.55em}
+#eastCard b{font-size:.85em;color:#866027}
+#panel #eastCard a:not([hidden]){display:block;color:white;background:#145449;border-radius:.65em;padding:.65em;text-decoration:none;margin-top:.6em}
+@media(max-width:520px){#eastCard:not([hidden]){flex-direction:column;text-align:center}}
+#panel[data-kind="map"]:has(.qRoute:not(.expanded)){width:min(94vw,1100px,calc(104dvh - 110px))}
+@media(max-height:540px) and (orientation:landscape){
+ #panel[data-kind="map"]:has(.qRoute:not(.expanded)){width:min(94vw,calc(114dvh + 95px))}
+ #atlas:has(.qRoute:not(.expanded)):not([hidden]){grid-template-rows:1fr 1fr}
+ #panel #atlas #bigmap.qRoute:not(.expanded){grid-row:1/3}
+ #atlas:has(.qRoute) #altitude{align-self:start}
+}#panel:has(#albumPane:not([hidden])) .panelHead{position:sticky;top:0;z-index:2;background:#fffaee;padding:.25em 0}
+#panel #eastCard img{height:auto;aspect-ratio:1;object-fit:contain;background:transparent;flex-shrink:0;border:0;filter:drop-shadow(0 .45em .45em #61401342)}
+#panel #eastCard a:not([hidden]){font-size:1.08em;font-weight:800;text-align:center}
+@media(min-width:521px) and (max-height:760px){#panel:has(#eastCard:not([hidden])) :is(#eastCard,#badgeCard) img{width:35%;max-height:34dvh}}
+#panel:has(#albumPane:not([hidden])) .panelHead{top:-1.2em;box-shadow:0 -1.2em #fffaee}
+@media(min-width:521px) and (max-height:760px){
+ #panel:has(#eastCard:not([hidden])) :is(#eastCard,#badgeCard){padding:.48em;line-height:1.35}
+ #panel:has(#eastCard:not([hidden])) :is(#eastCard,#badgeCard) img{max-height:29dvh;width:32%}
+ #panel:has(#eastCard:not([hidden])) :is(#eastCard,#badgeCard) a:not([hidden]){display:inline-block;margin:.3em 0 0;padding:.4em .7em;font-size:1.08em;font-weight:800}
+}

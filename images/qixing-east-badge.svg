@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 512 512" width="512" height="512">
+<title>七星山東峰</title>
+<defs>
+<linearGradient id="gold" x2=".87" y2=".45"><stop stop-color="#824105"/><stop offset=".18" stop-color="#ffcb48"/><stop offset=".26" stop-color="#fff7b5"/><stop offset=".47" stop-color="#db8013"/><stop offset=".7" stop-color="#ffdf65"/><stop offset=".8" stop-color="#fffddd"/><stop offset="1" stop-color="#d0810a"/></linearGradient>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#091647"/><stop offset=".24" stop-color="#254888"/><stop offset=".4" stop-color="#df7185"/><stop offset=".52" stop-color="#ffd073"/></linearGradient>
+<linearGradient id="hill" x2=".6" y2=".74"><stop stop-color="#8bb942"/><stop offset=".5" stop-color="#216e5b"/><stop offset="1" stop-color="#063444"/></linearGradient>
+<radialGradient id="sun"><stop stop-color="white"/><stop offset=".45" stop-color="#fffbb0"/><stop offset="1" stop-color="#ff9c16"/></radialGradient>
+<radialGradient id="base"><stop stop-color="#175d73"/><stop offset="1" stop-color="#071c3a"/></radialGradient>
+<path id="outline" d="M256 14Q295 14 326 63Q424 216 491 391Q524 497 402 497H110Q-12 497 21 391Q88 216 186 63Q217 14 256 14Z"/>
+<clipPath id="mask"><use xlink:href="#outline"/></clipPath>
+<g id="plume" stroke="#ffcf64" stroke-width="2" fill="#fff1bd"><path d="M0 0Q6 -69 40 -95M6 -34Q32 -73 64 -63Q26 -57 6 -34M4 -26Q4 -72 -19 -74Q0 -49 4 -26" fill="#528247"/><path d="M23 -72Q35 -123 92 -114Q48 -104 23 -72M30 -84Q66 -125 93 -98Q60 -102 30 -84M35 -88Q72 -104 83 -86Q66 -93 35 -88"/></g>
+</defs>
+<g clip-path="url(#mask)" stroke="url(#gold)" stroke-width="3" stroke-linejoin="round">
+<use xlink:href="#outline" fill="url(#sky)"/>
+<circle cx="203" cy="196" r="44" fill="url(#sun)"/>
+<path fill="#fff4da" d="M67 222Q114 175 146 203Q163 189 179 210H225L345 202Q350 177 379 185Q409 150 451 204L461 249H60Z"/>
+<path fill="#496594" d="M42 264L130 212L157 225L241 189L308 227L375 194L483 263V362H50Z"/>
+<path fill="url(#hill)" d="M25 326Q129 283 188 239Q212 217 227 219L274 239Q326 186 351 194Q389 201 467 289L501 406H11Z"/>
+<path fill="#80a444" d="M225 220Q195 263 157 281L214 265L188 297L274 239ZM352 195L322 248L340 240L296 308L396 265Z"/>
+<path fill="url(#hill)" d="M12 378Q158 330 214 309Q318 254 388 280L494 332V465H12Z"/>
+<path fill="#ceaa61" d="M263 301Q170 332 246 347Q279 355 157 408H242Q299 351 259 341Q199 335 263 301"/>
+<path fill="#604437" d="M297 169H317V354H297Z M237 196L254 182H300V208H254Z M314 198H376L387 211L376 224H314Z"/>
+<path fill="#605766" d="M170 405L220 370L239 377L269 345L290 347L302 322L351 316L373 353L424 369L459 409Z"/>
+<path fill="#a39480" d="M302 322L324 354L351 316L373 353L344 351L318 394L290 347ZM239 377L269 345L280 378L257 396Z"/>
+<g transform=""><use xlink:href="#plume" transform="translate(39 408) scale(1)"/><use xlink:href="#plume" transform="translate(68 393) scale(0.905)"/><use xlink:href="#plume" transform="translate(97 408) scale(0.81)"/><use xlink:href="#plume" transform="translate(126 393) scale(0.715)"/><use xlink:href="#plume" transform="translate(155 408) scale(0.62)"/></g><g transform="translate(512 0) scale(-1 1)"><use xlink:href="#plume" transform="translate(39 408) scale(1)"/><use xlink:href="#plume" transform="translate(68 393) scale(0.905)"/><use xlink:href="#plume" transform="translate(97 408) scale(0.81)"/><use xlink:href="#plume" transform="translate(126 393) scale(0.715)"/><use xlink:href="#plume" transform="translate(155 408) scale(0.62)"/></g>
+<path d="M8 420Q43 360 173 384Q246 397 326 384Q466 357 505 420V505H8Z" fill="url(#base)" stroke-width="8"/>
+<text x="256" y="463" font-size="69" font-family="Microsoft JhengHei,sans-serif" font-weight="900" text-anchor="middle" fill="url(#gold)" stroke="#653d0f" stroke-width="5" paint-order="stroke">七星山東峰</text>
+</g>
+<g fill="none"><use xlink:href="#outline" stroke="#824111" stroke-width="23"/><use xlink:href="#outline" stroke="url(#gold)" stroke-width="19"/><use xlink:href="#outline" stroke="#fff2a0" stroke-width="2.5"/></g></svg>
