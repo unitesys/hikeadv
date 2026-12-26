@@ -106,3 +106,8 @@ body.summitHome{animation:landscape 35s infinite alternate ease-in-out}
  #panel:has(#eastCard:not([hidden])) :is(#eastCard,#badgeCard) img{max-height:29dvh;width:32%}
  #panel:has(#eastCard:not([hidden])) :is(#eastCard,#badgeCard) a:not([hidden]){display:inline-block;margin:.3em 0 0;padding:.4em .7em;font-size:1.08em;font-weight:800}
 }
+#brief .teaHead #depart[hidden]{display:none}
+#brief .teaHead #sceneLoading{margin:0;background:#20564c;color:#fff7db;opacity:1;font-weight:700;border-radius:.75em;padding:.65em 1em}
+@media(max-width:560px){#brief .teaHead #sceneLoading{grid-area:2/1/3/3;width:100%}}
+.explorer .trailIcon,#thumb:after,#brief #depart:enabled::before{background-image:url('../images/v4-hike-icons.webp')}
+.explorer #tools .art-jacket{background-image:url('../images/v4-hike-jacket.webp')}

@@ -12,9 +12,9 @@ for(const b of document.querySelectorAll('[data-hero]'))b.onclick=()=>{
 $('#history').onclick=()=>$('#records').showModal()
 refresh()
 $('#guide').onclick=()=>{
- const book=window.open('handbook.html','hikeHandbook')
+ const book=window.open('v4-handbook.html','hikeHandbook')
  if(book)book.focus()
- else location.href='handbook.html'
+ else location.href='v4-handbook.html'
 }
 let stage='teapot'
 for(const btn of document.querySelectorAll('[data-stage]'))btn.onclick=()=>{
