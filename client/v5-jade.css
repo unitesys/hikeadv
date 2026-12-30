@@ -117,7 +117,7 @@ body.summitHome{animation:landscape 35s infinite alternate ease-in-out}
 .explorer #tools>button,.explorer #moves button,.explorer #shortcuts button:not([aria-pressed=true]),.explorer #utilitySettings summary{background:linear-gradient(#164a55,#092b3b);border-color:#ffd897}
 #v5perf{position:absolute;left:1.6%;top:20.6%;border:1px solid #ffd89c;background:#0b3345eb;color:#fff4cc;border-radius:.7em;font:bold clamp(9px,1.02cqw,16px) system-ui;padding:.35em .65em;pointer-events:none}
 #brief #depart{background:linear-gradient(#df6227,#ac371d)}
-#brief .teaHead h1:after{content:' V5';font-size:.53em;color:#a74024}
+
 .stageGrid button[disabled]{filter:grayscale(1);opacity:.55}
 
 @media(max-width:760px){#v5perf{font-size:1.16cqw;top:20.5%}}
@@ -153,17 +153,18 @@ body.summitHome{background:#10483f url(../images/v5-hike-home.jpg) center/cover 
  .summitHome .lobby{padding-block:0}
 }
 
-.summitHome .v5Brand{display:flex;align-items:center;justify-content:center;gap:.85em;margin:0 auto .42em}
+.summitHome .v5Brand{display:flex;justify-content:center;margin:.3em auto .65em}
 .v5Brand .strap{margin:0;padding:.32em 1.5em}
-.v5Brand a{display:block;margin:0;padding:0;background:none;box-shadow:none;font:inherit;width:clamp(52px,3.75em,84px);border-radius:50%;filter:drop-shadow(0 2px 3px #082f3470)}
+.v5Brand a{position:absolute;top:max(2vh,env(safe-area-inset-top));left:max(2vw,env(safe-area-inset-left));display:flex;align-items:center;gap:.55em;margin:0;padding:4px 1em 4px 4px;border:1px solid #ffdc8f99;border-radius:3em;background:#073f39ed;color:#fff4cf;font-size:clamp(16px,1.55vw,24px);font-weight:800;letter-spacing:.13em;line-height:1;white-space:nowrap;box-shadow:0 3px 12px #113c3933}
 .v5Brand a:is(:hover,:focus-visible){outline:2px solid #ffdc89;outline-offset:2px}
-.summitHome .v5Brand img{display:block;width:100%;height:auto;border-radius:50%;background:transparent}
+.summitHome .v5Brand img{display:block;width:2.65em;height:2.65em;border-radius:50%;background:transparent}
 @media(max-height:760px) and (orientation:landscape){.summitHome .lobby>h1{width:min(82%,49dvh)}}
 @media(max-height:540px) and (orientation:landscape){
- .summitHome .v5Brand{position:absolute;top:calc(env(safe-area-inset-top) + 8px);left:calc(env(safe-area-inset-left) + 8px)}
- .v5Brand a{width:50px}
+ .summitHome .v5Brand{margin:0}
 }
 
+@media(max-width:900px){.v5Brand a{font-size:14px;top:max(10px,env(safe-area-inset-top));left:max(12px,env(safe-area-inset-left))}}
+@media(orientation:landscape) and (max-width:665px){.v5Brand a{font-size:12px;flex-direction:column;letter-spacing:.05em;padding:.55em;border-radius:1em;left:6px}}
 #v5DemoOpen{position:absolute;right:max(2vw,env(safe-area-inset-right));top:max(2vh,env(safe-area-inset-top));display:flex;gap:.5em;align-items:center;justify-content:center;padding:.62em 1em;border:1px solid #ffcf77;background:#093831f5;color:#ffdf8a;box-shadow:0 3px 8px #09292255;border-radius:2em;font:bold clamp(14px,1.2vw,20px) "Microsoft JhengHei",sans-serif;min-height:40px}
 #v5DemoOpen:hover{background:#156054}
 #v5DemoOpen span{font-size:.84em;color:inherit}
@@ -174,3 +175,39 @@ body.summitHome{background:#10483f url(../images/v5-hike-home.jpg) center/cover 
 #v5Demo p{padding:.5em 1em}
 @media(orientation:portrait){#v5DemoOpen{top:calc(38vw + 4px);right:50%;transform:translateX(50%);font-size:13px;min-height:34px;padding:.4em .95em}}
 @media(max-height:540px) and (orientation:landscape){#v5DemoOpen{font-size:12px;padding:.4em .8em;min-height:34px}}
+
+@media(orientation:portrait) and (max-width:900px){
+ .v5Brand a{left:50%;transform:translateX(-50%);top:max(8px,env(safe-area-inset-top));font-size:clamp(13px,3.5vw,18px);padding:3px .85em 3px 3px}
+ .summitHome .v5Brand img{width:2.3em;height:2.3em}
+ .summitHome .lobby{margin-top:0;padding-top:max(54vw,calc(38vw + 50px))}
+ .summitHome .lodge{padding:.85em .95em;gap:.65em}
+ .summitHome .playerBar button{min-height:34px}
+ .summitHome .heroes button{min-height:43px}
+ .summitHome #go{min-height:44px}
+}
+@media(orientation:portrait) and (max-height:680px){
+ .summitHome .lodge{gap:.42em;padding:.6em .75em}
+ .summitHome .lobby>h1{width:64%}
+ .summitHome .v5Brand{margin:0 auto .35em}
+ .summitHome .lobby{padding-top:calc(38vw + 42px)}
+ .summitHome .stageGrid .trailBadge{width:2.3em}
+}
+@media(orientation:landscape) and (max-height:540px){
+ .summitHome .lobby{padding:3px 0 7px}
+ .summitHome .lodge{gap:.34em;padding:.45em .7em}
+ .summitHome .stageGrid button{font-size:clamp(11px,3.5cqw,14px);padding-block:.4em}
+ .summitHome .stageGrid .trailBadge{width:2.35em}
+ .summitHome .playerBar{padding-bottom:.12em}
+ .summitHome #go{padding:.45em}
+ .summitHome .copyright-footer{padding-top:.18em}
+}
+@media(orientation:landscape) and (max-height:360px){
+ .summitHome .lobby>h1{width:41dvh}
+ .summitHome .stageGrid .trailBadge{width:1.9em}
+ .summitHome .lodge{gap:.24em}
+ .summitHome .heroes button:before{width:2.2em;height:2.2em}
+}
+
+.summitHome .heroes button[data-hero]::before{flex:none;background:url("../images/v5-portraits.png") 61.6% 10.1% / 1050% auto no-repeat;border:1.5px solid #eddeb4;box-shadow:none;box-sizing:border-box}
+.summitHome .heroes button[data-hero="male"]::before{background-position:90% 26.8%;background-size:1570% auto}
+.summitHome .heroes button[data-hero][aria-pressed="true"]::before{border-color:#ffd767}

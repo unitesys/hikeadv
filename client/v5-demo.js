@@ -8,6 +8,8 @@
  channel.rel='noopener noreferrer'
  channel.title='前往趴趴走的青鳥 YouTube 頻道（另開分頁）'
  channel.innerHTML='<img src="../images/bluebird-logo09.png" alt="趴趴走的青鳥 YouTube 頻道（另開分頁）">'
+ channel.querySelector('img').alt=''
+ channel.append('青鳥山林誌')
  strap.before(brand)
  brand.append(channel,strap)
  const button=document.createElement('button')

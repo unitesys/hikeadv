@@ -15,7 +15,7 @@ function fromHash(){
 }
 function closeBook(){
  if(window.opener&&!window.opener.closed)window.close()
- else location.href='v5-home.html'
+ else location.href='home.html'
 }
 for(const button of document.querySelectorAll('[data-dismiss]'))button.onclick=closeBook
 for(const [index,tab] of tabs.entries()){
