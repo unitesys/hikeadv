@@ -136,7 +136,7 @@ body.summitHome{background:#10483f url(../images/v5-hike-home.jpg) center/cover 
 #displayPane label:has(input[type=radio]:checked){background:#12594f;color:#fff;border-color:#12594f}
 #displayPane input{margin:0;width:1.1em;height:1.1em;accent-color:#ecac32}
 #displayPane .monitor{justify-content:space-between;padding-inline:1em}
-#panel #displayPane button{width:100%;margin:0;justify-self:stretch;background:#ffcb64;color:#283628;padding:.78em;border-radius:.7em;font-weight:bold}
+#panel #displayPane button{display:flex;justify-content:center;align-items:center;text-align:center;width:100%;margin:0;justify-self:stretch;background:#ffcb64;color:#283628;padding:.78em;border-radius:.7em;font-weight:bold}
 @media(max-height:460px){#panel[data-kind=display]{font-size:14px;padding:.85em}#displayPane{gap:.45em}#displayPane label{padding-block:.5em}}
 
 @media(orientation:portrait){
@@ -211,3 +211,10 @@ body.summitHome{background:#10483f url(../images/v5-hike-home.jpg) center/cover 
 .summitHome .heroes button[data-hero]::before{flex:none;background:url("../images/v5-portraits.png") 61.6% 10.1% / 1050% auto no-repeat;border:1.5px solid #eddeb4;box-shadow:none;box-sizing:border-box}
 .summitHome .heroes button[data-hero="male"]::before{background-position:90% 26.8%;background-size:1570% auto}
 .summitHome .heroes button[data-hero][aria-pressed="true"]::before{border-color:#ffd767}
+
+@media (orientation:landscape) and (min-width:540px) and (max-height:520px){
+ #panel[data-kind=display]{width:min(94vw,40em);font-size:14px;padding:.9em}
+ #displayPane{grid-template-columns:repeat(2,minmax(0,1fr));gap:.7em 1em}
+ #displayPane label{padding-block:.68em}
+ #displayPane .monitor{padding-inline:.75em}
+}
