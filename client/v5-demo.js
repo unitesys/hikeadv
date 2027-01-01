@@ -3,12 +3,9 @@
  const brand=document.createElement('div')
  brand.className='v5Brand'
  const channel=document.createElement('a')
- channel.href='https://www.youtube.com/channel/UCfwpTLtPJEbrPRxIKJtxMwg'
- channel.target='_blank'
- channel.rel='noopener noreferrer'
- channel.title='前往趴趴走的青鳥 YouTube 頻道（另開分頁）'
- channel.innerHTML='<img src="../images/bluebird-logo09.png" alt="趴趴走的青鳥 YouTube 頻道（另開分頁）">'
- channel.querySelector('img').alt=''
+ channel.href='https://unitesys.github.io/game/hike.html'
+ channel.title='返回青鳥山林誌遊戲系列主頁'
+ channel.innerHTML='<img src="../images/bluebird-logo09.png" alt="">'
  channel.append('青鳥山林誌')
  strap.before(brand)
  brand.append(channel,strap)
